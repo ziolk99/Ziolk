@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CapCut Pro y Deluxe - ¡Descarga Ahora!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        oscuro: '#0A0A0A', // Casi negro para un look más profundo
+                        gris: '#1A1A1A',
+                        azulCeleste: '#00FFFF', // Azul brillante como pediste
+                        claro: '#E0E0E0',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .texto-brillo {
+                text-shadow: 0 0 10px var(--tw-colors-azulCeleste), 0 0 20px rgba(0, 255, 255, 0.5);
+            }
+            .borde-neon {
+                box-shadow: 0 0 8px var(--tw-colors-azulCeleste), 0 0 20px rgba(0, 255, 255, 0.4);
+            }
+            .boton-neon {
+                background-color: var(--tw-colors-azulCeleste);
+                color: var(--tw-colors-oscuro);
+                box-shadow: 0 0 10px var(--tw-colors-azulCeleste);
+                transition: all 0.3s ease-in-out;
+            }
+            .boton-neon:hover {
+                box-shadow: 0 0 15px var(--tw-colors-azulCeleste), 0 0 30px rgba(0, 255, 255, 0.7);
+                transform: scale(1.05);
+            }
+            .boton-neon:active {
+                transform: scale(0.98);
+            }
+        }
+    </style>
+</head>
+<body class="bg-oscuro text-claro min-h-screen flex items-center justify-center p-4">
+    <!-- Música de Fondo (Yoshi's Island) -->
+    <audio autoplay loop>
+        <!-- Puedes cambiar esta URL por otra música si lo deseas -->
+        <source src="https://www.dl.dropboxusercontent.com/s/7q9m59w3yq3z2qf/Yoshi's%20Island%20Theme%20Song.mp3?dl=0" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    
+
+    <!-- Contenedor principal -->
+    <div class="w-full max-w-md bg-gris rounded-2xl overflow-hidden borde-neon transition-all duration-300">
+        
+        <!-- Sección de Imagen -->
+        <div class="w-full h-64 flex items-center justify-center p-4 bg-gray-900">
+            <!-- La imagen de CapCut que me proporcionaste -->
+            <img 
+                src="https://www.dl.dropboxusercontent.com/s/s7p7x2k0c4q9w0m/CapCut_logo.png?dl=0" 
+                alt="Logo de CapCut" 
+                class="max-w-full max-h-full object-contain"
+            >
+        </div>
+
+        <!-- Sección de Texto -->
+        <div class="p-6">
+            <h1 class="text-3xl font-bold text-center mb-4 texto-brillo">
+                CapCut Pro & Deluxe
+            </h1>
+            <p class="text-gray-300 text-center mb-6 leading-relaxed">
+                ¡Obtén la versión Pro y Deluxe de CapCut ahora mismo! Desbloquea todas las funciones avanzadas para tus ediciones de video y lleva tu creatividad al siguiente nivel. Descarga el archivo APK de forma segura y rápida.
+            </p>
+
+            <!-- Botón de Descargar -->
+            <div class="text-center mt-8">
+                <!-- Enlace de MediaFire que me proporcionaste -->
+                <a 
+                    href="https://www.mediafire.com/file/m9vu0lgcyfkdold/CapCut-Pro_n_deluxe.apk/file" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-3 py-4 px-8 rounded-xl font-semibold boton-neon"
+                >
+                    <i class="fa fa-download fa-lg"></i>
+                    Descargar CapCut Pro APK
+                </a>
+                <p class="text-gray-400 text-sm mt-3">
+                    Tamaño: 272.39 MB | Versión: Pro & Deluxe
+                </p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
